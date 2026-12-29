@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Subashun Vikash, AI engineer working on agents, LLM tools and AIOps. I build AI systems you can observe, test and trust.">
+<img src="assets/header.svg" width="100%" alt="Subashun Vikash, AI engineer working on agents, LLM tools and AIOps. I build AI systems you can observe, test and trust.">
 
 I'm an AI engineer with a background in AIOps. I build multi-agent systems and the parts that make them dependable: orchestration, evaluation, monitoring, cost limits and human approval.
 
