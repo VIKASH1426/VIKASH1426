@@ -12,7 +12,6 @@ AIOps engineer at Tata Consultancy Services in Chennai, working on observability
 | [Agent Kitchen](https://github.com/VIKASH1426/agent-kitchen) | Live dashboard of what coding agents are doing and what needs a person | Node.js, D3 |
 | [Quest Board](https://github.com/VIKASH1426/quest-board) | Routes coding tasks to the cheapest capable model, with budgets and approvals | TypeScript, Next.js, MCP |
 | [Signal Desk](https://github.com/VIKASH1426/signal-desk) | Incident tracker for on-call shift handovers | FastAPI, SQLite |
-| [Medicine Tracker](https://github.com/VIKASH1426/medicine-tracker) | Full-stack medicine schedule tracker (in progress) | FastAPI, PostgreSQL, React |
 
 ## Experience
 
