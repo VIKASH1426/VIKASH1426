@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-label="Subashun Vikash, AIOps engineer. I build tools that keep AI agents observable, tested and under control.">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#5eead4" stop-opacity="0"/><stop offset=".25" stop-color="#5eead4"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#16323a"/></pattern>
+    <clipPath id="r"><rect width="1280" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="340" fill="#0b1a20"/>
+    <rect width="1280" height="340" fill="url(#grid)"/>
+    <path d="M640 232 L690 226 L730 238 L775 222 L815 234 L855 219 L895 229 L930 212 L960 224 L985 76 L1012 262 L1036 214 L1075 226 L1115 212 L1155 224 L1200 210 L1240 220 L1280 212 V286 L1240 292 L1200 280 L1155 294 L1115 282 L1075 296 L1036 286 L960 292 L930 280 L895 297 L855 287 L815 300 L775 290 L730 304 L690 292 L640 298Z" fill="#5eead4" opacity=".07"/>
+    <path d="M600 262 L640 256 L690 248 L730 260 L775 244 L815 256 L855 241 L895 251 L930 234 L960 246 L985 82 L1012 284 L1036 236 L1075 248 L1115 234 L1155 246 L1200 232 L1240 242 L1280 234" fill="none" stroke="url(#fade)" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="985" cy="82" r="17" fill="none" stroke="#fbbf24" stroke-width="2" opacity=".55"/>
+    <circle cx="985" cy="82" r="7" fill="#fbbf24"/>
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+      <text x="1012" y="78" fill="#fbbf24" font-size="18" font-weight="600">anomaly found</text>
+      <text x="1012" y="101" fill="#8fb3b5" font-size="16">before the alert fired</text>
+      <text x="60" y="128" fill="#f1f7f6" font-size="64" font-weight="700" letter-spacing="-1.5">Subashun Vikash</text>
+      <text x="62" y="174" fill="#5eead4" font-size="27" font-weight="600">AIOps engineer</text>
+      <text x="62" y="222" fill="#b9cfd0" font-size="22">I build tools that keep AI agents</text>
+      <text x="62" y="252" fill="#b9cfd0" font-size="22">observable, tested and under control.</text>
+    </g>
+  </g>
+</svg>
