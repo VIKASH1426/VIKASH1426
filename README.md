@@ -1,6 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Subashun Vikash, AIOps engineer. I build tools that keep AI agents observable, tested and under control.">
+<img src="assets/banner.svg" width="100%" alt="Subashun Vikash, AI engineer working on agents, LLM tools and AIOps. I build AI systems you can observe, test and trust.">
 
-By day I work on monitoring, anomaly detection and incident analysis at **Tata Consultancy Services** in Chennai. In my own time I apply the same thinking to AI agents: watch what they do, test what they claim, and keep a person in charge of the risky parts.
+I'm an AI engineer with a background in AIOps. I build multi-agent systems and the parts that make them dependable: orchestration, evaluation, monitoring, cost limits and human approval.
+
+My work in anomaly detection and incident analysis shapes how I build: watch what an AI system does, test what it claims, and plan for when it fails.
 
 **[LinkedIn](https://www.linkedin.com/in/subashunvikash)** · **[IEEE paper](https://ieeexplore.ieee.org/document/11011825)** · **[All repositories](https://github.com/VIKASH1426?tab=repositories)**
 
